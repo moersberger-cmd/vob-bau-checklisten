@@ -1,0 +1,8 @@
+id,titel,gewerk,folgegewerk,norm,prueffelder
+"druck","Dichtheitsprüfung (Heizung / Sanitär)","SHK, Fußbodenheizung, Trinkwasser, Abwasser","Estrichbau / Trockenbau","DIN EN 1264-4 / DIN EN 806-4 / ZVSHK","Prüfmedium; Prüfdruck; Prüfdauer; Druckabfall"
+"vde","Elektro-Erstprüfung (DIN VDE 0100-600)","Elektroinstallation","Trockenbau / Putz / Inbetriebnahme","DIN VDE 0100-600","Prüfgerät / Kalibrierung; Isolationswiderstand; Schleifenimpedanz (Zs); RCD / FI-Auslösezeit"
+"abdichtung","Abdichtungsprüfung Nassbereich (DIN 18534)","Abdichtung, Bad, Balkon","Fliesenleger","DIN 18534","Abdichtungssystem; Trockenschichtdicke; Ecken / Manschetten; Trocknungszeit"
+"cm","Feuchte- / CM-Messung (Belegreife Estrich)","Estrich, Bodenbelag, Parkett","Bodenleger / Parkettleger","DIN 18560 / BEB-Hinweisblatt","Estrichart; Messwert; Grenzwert Belegreife; Raumtemperatur / r. F."
+"lueftung","Lüftung / Volumenstrom-Messung","RLT, KWL, Klima","Inbetriebnahme / Bauherr","DIN 1946-6","Volumenstrom Soll; Volumenstrom Ist; Klappen / Filter"
+"brandschutz","Brandschutz / Abschottungs-Nachweis","Trockenbau, TGA, Brandschutz","Trockenbau / Sachverständiger","DIN 4102 / abZ / aBG","Schott-System / Zulassung; Feuerwiderstandsklasse; Kennzeichnungsschild"
+"sicht","Sicht- und Maßprüfung (Rohbau / Ausbau)","Rohbau, Trockenbau, Putz, Maler","Ausbau / Folgegewerk","DIN 18202","Ebenheit / Maßhaltigkeit; Anschlüsse & Fugen; Untergrund"

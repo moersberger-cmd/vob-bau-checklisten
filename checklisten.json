@@ -1,0 +1,172 @@
+[
+  {
+    "id": "druck",
+    "titel": "Dichtheitsprüfung (Heizung / Sanitär)",
+    "gewerk": "SHK, Fußbodenheizung, Trinkwasser, Abwasser",
+    "folgegewerk": "Estrichbau / Trockenbau",
+    "norm": "DIN EN 1264-4 / DIN EN 806-4 / ZVSHK",
+    "felder": [
+      {
+        "label": "Prüfmedium",
+        "beispiel": "Wasser / ölfreie Druckluft"
+      },
+      {
+        "label": "Prüfdruck",
+        "beispiel": "4,0 bar"
+      },
+      {
+        "label": "Prüfdauer",
+        "beispiel": "60 Min."
+      },
+      {
+        "label": "Druckabfall",
+        "beispiel": "0,0 bar"
+      }
+    ],
+    "foto_hinweis": "Rohrverlauf, Verteiler und Manometer vor dem Estrich oder Schließen der Wand fotografieren."
+  },
+  {
+    "id": "vde",
+    "titel": "Elektro-Erstprüfung (DIN VDE 0100-600)",
+    "gewerk": "Elektroinstallation",
+    "folgegewerk": "Trockenbau / Putz / Inbetriebnahme",
+    "norm": "DIN VDE 0100-600",
+    "felder": [
+      {
+        "label": "Prüfgerät / Kalibrierung",
+        "beispiel": "Gerätetyp + Kalibrierdatum"
+      },
+      {
+        "label": "Isolationswiderstand",
+        "beispiel": "> 500 MΩ"
+      },
+      {
+        "label": "Schleifenimpedanz (Zs)",
+        "beispiel": "Messwert je Stromkreis"
+      },
+      {
+        "label": "RCD / FI-Auslösezeit",
+        "beispiel": "Messwert ms"
+      }
+    ],
+    "foto_hinweis": "Leitungsführung in Installationszonen, Dosen und Verteiler vor dem Verputzen fotografieren."
+  },
+  {
+    "id": "abdichtung",
+    "titel": "Abdichtungsprüfung Nassbereich (DIN 18534)",
+    "gewerk": "Abdichtung, Bad, Balkon",
+    "folgegewerk": "Fliesenleger",
+    "norm": "DIN 18534",
+    "felder": [
+      {
+        "label": "Abdichtungssystem",
+        "beispiel": "Verbundabdichtung 2-lagig"
+      },
+      {
+        "label": "Trockenschichtdicke",
+        "beispiel": "2,0 mm"
+      },
+      {
+        "label": "Ecken / Manschetten",
+        "beispiel": "vollständig eingearbeitet"
+      },
+      {
+        "label": "Trocknungszeit",
+        "beispiel": "24 Std."
+      }
+    ],
+    "foto_hinweis": "Dichtbänder, Innenecken, Rohrdurchführungen und Bodenabläufe vor dem Fliesen fotografieren."
+  },
+  {
+    "id": "cm",
+    "titel": "Feuchte- / CM-Messung (Belegreife Estrich)",
+    "gewerk": "Estrich, Bodenbelag, Parkett",
+    "folgegewerk": "Bodenleger / Parkettleger",
+    "norm": "DIN 18560 / BEB-Hinweisblatt",
+    "felder": [
+      {
+        "label": "Estrichart",
+        "beispiel": "Zementestrich (CT) / Calciumsulfat (CA)"
+      },
+      {
+        "label": "Messwert",
+        "beispiel": "1,8 CM-%"
+      },
+      {
+        "label": "Grenzwert Belegreife",
+        "beispiel": "≤ 2,0 CM-% (unbeheizt CT)"
+      },
+      {
+        "label": "Raumtemperatur / r. F.",
+        "beispiel": "19 °C / 55 %"
+      }
+    ],
+    "foto_hinweis": "Entnahmestelle, Einwaage und Manometer-Anzeige nach Prüfdauer dokumentieren."
+  },
+  {
+    "id": "lueftung",
+    "titel": "Lüftung / Volumenstrom-Messung",
+    "gewerk": "RLT, KWL, Klima",
+    "folgegewerk": "Inbetriebnahme / Bauherr",
+    "norm": "DIN 1946-6",
+    "felder": [
+      {
+        "label": "Volumenstrom Soll",
+        "beispiel": "30 m³/h"
+      },
+      {
+        "label": "Volumenstrom Ist",
+        "beispiel": "31 m³/h"
+      },
+      {
+        "label": "Klappen / Filter",
+        "beispiel": "geprüft, sauber"
+      }
+    ],
+    "foto_hinweis": "Ventileinstellungen und Messanzeige je Raum dokumentieren."
+  },
+  {
+    "id": "brandschutz",
+    "titel": "Brandschutz / Abschottungs-Nachweis",
+    "gewerk": "Trockenbau, TGA, Brandschutz",
+    "folgegewerk": "Trockenbau / Sachverständiger",
+    "norm": "DIN 4102 / abZ / aBG",
+    "felder": [
+      {
+        "label": "Schott-System / Zulassung",
+        "beispiel": "Hersteller + abZ/aBG-Nummer"
+      },
+      {
+        "label": "Feuerwiderstandsklasse",
+        "beispiel": "S 90"
+      },
+      {
+        "label": "Kennzeichnungsschild",
+        "beispiel": "angebracht"
+      }
+    ],
+    "foto_hinweis": "Jede abgeschottete Durchdringung inklusive Kennzeichnungsschild vor dem Schließen der Decke fotografieren."
+  },
+  {
+    "id": "sicht",
+    "titel": "Sicht- und Maßprüfung (Rohbau / Ausbau)",
+    "gewerk": "Rohbau, Trockenbau, Putz, Maler",
+    "folgegewerk": "Ausbau / Folgegewerk",
+    "norm": "DIN 18202",
+    "felder": [
+      {
+        "label": "Ebenheit / Maßhaltigkeit",
+        "beispiel": "DIN 18202 eingehalten"
+      },
+      {
+        "label": "Anschlüsse & Fugen",
+        "beispiel": "fachgerecht ausgeführt"
+      },
+      {
+        "label": "Untergrund",
+        "beispiel": "trocken, tragfähig"
+      }
+    ],
+    "foto_hinweis": "Übersichts- und Detailfotos mit Zollstock oder Richtlatte sichern."
+  }
+]
