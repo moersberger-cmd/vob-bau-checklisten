@@ -1,0 +1,48 @@
+{
+  "name": "vob-bau-checklisten",
+  "version": "1.0.0",
+  "description": "Open German VOB/DIN construction site inspection checklists before cover-up (SHK, VDE 0100-600, DIN 18534, CM, DIN 1946-6, firestop, DIN 18202).",
+  "type": "module",
+  "main": "./checklisten.mjs",
+  "exports": {
+    ".": "./checklisten.mjs",
+    "./checklisten.json": "./checklisten.json",
+    "./checklisten.csv": "./checklisten.csv"
+  },
+  "files": [
+    "checklisten.mjs",
+    "checklisten.json",
+    "checklisten.csv",
+    "vorlagen",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.mjs"
+  },
+  "keywords": [
+    "vob",
+    "bau",
+    "baustelle",
+    "baudokumentation",
+    "checklisten",
+    "handwerk",
+    "shk",
+    "vde",
+    "din-18534",
+    "bauakte"
+  ],
+  "author": "Marvin Mörsberger (MoersbergerIT) <kontakt@moersbergerit.de> (https://www.moersbergerit.de/)",
+  "license": "CC-BY-4.0",
+  "homepage": "https://bauakte.moersbergerit.de/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/moersberger-cmd/vob-bau-checklisten.git"
+  },
+  "bugs": {
+    "url": "https://github.com/moersberger-cmd/vob-bau-checklisten/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

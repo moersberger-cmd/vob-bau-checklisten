@@ -1,0 +1,49 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "vob-bau-checklisten"
+version = "1.0.0"
+description = "Open German VOB/DIN construction site inspection checklists before cover-up (SHK, VDE 0100-600, DIN 18534, CM, DIN 1946-6, firestop, DIN 18202)."
+readme = "README.md"
+license = {text = "CC-BY-4.0"}
+requires-python = ">=3.10"
+authors = [
+  {name = "Marvin Mörsberger (MoersbergerIT)", email = "kontakt@moersbergerit.de"}
+]
+keywords = ["vob", "bau", "baustelle", "baudokumentation", "checklisten", "handwerk", "shk", "vde", "bauakte"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Operating System :: OS Independent",
+]
+
+[project.urls]
+"Homepage" = "https://bauakte.moersbergerit.de/"
+"AuswahlHeld" = "https://auswahlheld.moersbergerit.de/"
+"UebergabeHeld" = "https://uebergabeheld.moersbergerit.de/"
+"Repository" = "https://github.com/moersberger-cmd/vob-bau-checklisten"
+
+[tool.hatch.build.targets.wheel]
+only-include = ["checklisten.py", "checklisten.json", "checklisten.csv"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"checklisten.py" = "checklisten.py"
+"checklisten.json" = "checklisten.json"
+"checklisten.csv" = "checklisten.csv"
+
+[tool.hatch.build.targets.sdist]
+include = [
+  "checklisten.py",
+  "checklisten.json",
+  "checklisten.csv",
+  "vorlagen/*.md",
+  "README.md",
+  "LICENSE",
+  "tests/*.py",
+]
